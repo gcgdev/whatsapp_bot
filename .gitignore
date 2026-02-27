@@ -1,0 +1,34 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Sensitive local configs
+configs/blacklist.local.json
+internal/catalog/business_rules.local.json
+
+# SQLite/session data
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.out
+*~
+bin/
+dist/
+
+# Logs and local archives
+*.log
+*.zip
+backups/
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

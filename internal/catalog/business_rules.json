@@ -1,0 +1,254 @@
+{
+  "store_name": "Calegari Malhas",
+  "currency": "BRL",
+
+  "catalog": {
+    "blank_shirts": [
+      {
+        "id": "adult_poly_own_white_mescla_P_GG",
+        "audience": "adult",
+        "material": "polyester",
+        "source": "own_manufacturing",
+        "colors": ["branca", "mescla"],
+        "sizes": ["P", "M", "G", "GG"],
+        "price": 12.0
+      },
+      {
+        "id": "adult_poly_own_colored_P_GG",
+        "audience": "adult",
+        "material": "polyester",
+        "source": "own_manufacturing",
+        "colors": ["vermelha", "azul_marinho", "azul_royal", "preta", "verde_neon", "rosa_neon", "azul_bebe", "rosa_bebe"],
+        "sizes": ["P", "M", "G", "GG"],
+        "price": 17.0
+      },
+      {
+        "id": "adult_poly_own_white_XG",
+        "audience": "adult",
+        "material": "polyester",
+        "source": "own_manufacturing",
+        "colors": ["branca"],
+        "sizes": ["XG"],
+        "price": 34.0
+      },
+      {
+        "id": "adult_poly_own_mescla_colored_XG",
+        "audience": "adult",
+        "material": "polyester",
+        "source": "own_manufacturing",
+        "colors": ["mescla", "vermelha", "azul_marinho", "azul_royal", "preta", "verde_neon", "rosa_neon", "azul_bebe", "rosa_bebe"],
+        "sizes": ["XG"],
+        "price": 40.0
+      },
+      {
+        "id": "adult_poly_4k_colored_P_GG",
+        "audience": "adult",
+        "material": "polyester",
+        "source": "4k",
+        "colors": ["laranja", "verde_bandeira", "amarelo", "verde_musgo", "bordo", "pink", "azul_turquesa", "rosa_chiclete", "lilas", "bege"],
+        "sizes": ["P", "M", "G", "GG"],
+        "price": 24.0
+      },
+
+      {
+        "id": "adult_cotton_colored_P_GG",
+        "audience": "adult",
+        "material": "cotton",
+        "source": "4k",
+        "colors": ["preto", "marinho", "royal", "pink", "rosa_chiclete", "azul_turquesa", "branco", "rosa_goiaba"],
+        "sizes": ["P", "M", "G", "GG"],
+        "price": 24.0
+      },
+
+      {
+        "id": "adult_baby_viscolycra_colored_P_XG",
+        "audience": "adult",
+        "material": "viscolycra",
+        "source": "4k",
+        "colors": ["preto", "marinho", "pink", "bordo", "mescla", "branco"],
+        "sizes": ["P", "M", "G", "GG", "XG"],
+        "price": 24.0
+      },
+
+      {
+        "id": "kids_poly_own_white_P_GG",
+        "audience": "kids",
+        "material": "polyester",
+        "source": "4k",
+        "colors": ["branca"],
+        "sizes": ["PP","P", "M", "G"],
+        "price": 9.0
+      },
+      {
+        "id": "kids_poly_own_white_GG",
+        "audience": "kids",
+        "material": "polyester",
+        "source": "4k",
+        "colors": ["branca"],
+        "sizes": ["GG"],
+        "price": 10.0
+      },
+      {
+        "id": "kids_poly_colored_P_GG",
+        "audience": "kids",
+        "material": "polyester",
+        "source": "4k",
+        "colors": ["preto", "marinho", "azul_royal", "azul_turquesa", "azul_bebe", "pink", "rosa_chiclete", "rosa_bebe", "verde_bandeira", "amarelo", "laranja", "vermelho", "roxo", "lilas"],
+        "sizes": ["P", "M", "G", "GG"],
+        "price": 12.0
+      }
+    ]
+  },
+
+  "printing": {
+    "sublimacao": {
+      "adult": {
+        "polyester_own_white_mescla": {
+          "sizes": ["P", "M", "G", "GG"],
+          "one_print_front_or_back": 22.0,
+          "two_prints_front_and_back": 26.0
+        },
+        "polyester_4k_white": {
+          "sizes": ["XG"],
+          "one_print_front_or_back": 38.0,
+          "two_prints_front_and_back": 40.0
+        },
+        "polyester_4k_mescla": {
+          "sizes": ["XG"],
+          "one_print_front_or_back": 53.0,
+          "two_prints_front_and_back": 55.0
+        }
+      },
+      "kids": {
+        "polyester_4k_white": {
+          "sizes": ["P", "M", "G", "GG"],
+          "one_print_front_or_back": 17.0,
+          "two_prints_front_and_back": 21.0
+        }
+      }
+    },
+
+    "dtf": {
+      "a4": {
+        "adult": {
+          "polyester_own": {
+            "sizes": ["P", "M", "G", "GG"],
+            "front_only": 30.0,
+            "front_and_back": 38.0
+          },
+          "cotton_4k": {
+            "sizes": ["P", "M", "G", "GG"],
+            "front_only": 40.0,
+            "front_and_back": 50.0
+          },
+          "polyester_4k": {
+            "sizes": ["P", "M", "G", "GG"],
+            "front_only": 35.0,
+            "front_and_back": 45.0
+          },
+          "viscolycra_babylook": {
+            "sizes": ["P", "M", "G", "GG", "XG"],
+            "front_only": 38.0,
+            "front_and_back": 48.0
+          }
+        }
+      },
+
+      "a3": {
+        "adult": {
+          "polyester_own": {
+            "sizes": ["P", "M", "G", "GG"],
+            "front_only": 37.0,
+            "front_and_back": 47.0
+          },
+          "cotton": {
+            "sizes": ["P", "M", "G", "GG"],
+            "front_only": 50.0,
+            "front_and_back": 60.0
+          },
+          "polyester_4k": {
+            "sizes": ["P", "M", "G", "GG"],
+            "front_only": 45.0,
+            "front_and_back": 55.0
+          }
+        }
+      },
+
+      "kids": {
+        "polyester_4k": {
+          "sizes": ["P", "M", "G", "GG"],
+          "front_only": 25.0,
+          "front_and_back": 35.0
+        }
+      }
+    }
+  },
+
+
+  "quote_engine": {
+    "art_value": 50.0,
+    "min_qty_for_art_split": 11,
+
+    "dtf": {
+      "a4": {
+        "front_only": {
+          "poly_own_colors_P_GG": 25.0,
+          "poly_4k_colors_P_GG": 28.0,
+          "cotton_4k_colors_P_GG": 32.0,
+          "viscolycra_baby_P_XG": 30.0,
+          "poly_4k_colors_XG": 44.0,
+          "cotton_4k_colors_XG": 54.0
+        },
+        "front_and_back": {
+          "poly_own_colors_P_GG": 33.0,
+          "poly_4k_colors_P_GG": 38.0,
+          "cotton_4k_colors_P_GG": 42.0,
+          "viscolycra_baby_P_XG": 40.0,
+          "poly_4k_colors_XG": 54.0,
+          "cotton_4k_colors_XG": 68.0
+        }
+      },
+      "a3": {
+        "front_only": {
+          "poly_own_colors_P_GG": 32.0,
+          "poly_4k_colors_P_GG": 40.0,
+          "cotton_4k_colors_P_GG": 45.0,
+          "viscolycra_baby_P_XG": 42.0,
+          "poly_4k_colors_XG": 55.0,
+          "cotton_4k_colors_XG": 65.0
+        },
+        "front_and_back": {
+          "poly_own_colors_P_GG": 42.0,
+          "poly_4k_colors_P_GG": 50.0,
+          "cotton_4k_colors_P_GG": 55.0,
+          "viscolycra_baby_P_XG": 52.0,
+          "poly_4k_colors_XG": 65.0,
+          "cotton_4k_colors_XG": 75.0
+        }
+      }
+    },
+
+    "sublimation": {
+      "a4": {
+        "front_only": {
+          "poly_own_white_or_mescla_P_GG": 16.0,
+          "poly_4k_white_XG": 33.0,
+          "poly_4k_mescla_XG": 46.0
+        },
+        "front_and_back": {
+          "poly_own_white_or_mescla_P_GG": 17.0,
+          "poly_4k_white_XG": 35.0,
+          "poly_4k_mescla_XG": 48.0
+        }
+      }
+    }
+  },
+
+
+  "rules": [
+    "Sempre perguntar quantidade antes de dar preço final",
+    "Sempre perguntar tamanho e cor",
+    "Se faltar preço no catálogo (price=null), dizer que vai confirmar na confecção e retornar o preço depois",
+    "Se faltar preço na impressão (price=null), dizer que vai confirmar na impressão e retornar o preço depois"]
+
+}
